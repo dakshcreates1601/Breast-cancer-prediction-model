@@ -1,0 +1,1 @@
+This project is a machine learning-based system designed to predict whether a breast cancer tumor is benign or malignant using diagnostic medical data. The model applies data preprocessing, feature selection, and supervised learning techniques to deliver accurate and reliable predictions that can assist in early-stage cancer detection.
